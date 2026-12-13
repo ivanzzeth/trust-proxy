@@ -6,6 +6,8 @@
 #     Baking it into a published image would leak secrets.
 .git
 .github
+deploy/env
+.release
 data
 dashboard/dist
 dashboard/node_modules
